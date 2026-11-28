@@ -1,0 +1,1 @@
+name=artd companion zygisk/x86_64.so

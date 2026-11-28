@@ -1,0 +1,6 @@
+id=zygisk_lsengine
+name=LsEngine
+version=${versionName} (${versionCode}-${versionHash})
+versionCode=${versionCode}
+author=Yans07
+description=A modern, Xposed-compatible framework for Android application hooking. (Android 8.1 ~ 17)

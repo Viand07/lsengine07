@@ -1,0 +1,1 @@
+name=artd companion zygisk/riscv64.so

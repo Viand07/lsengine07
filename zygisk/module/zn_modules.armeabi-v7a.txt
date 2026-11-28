@@ -1,0 +1,1 @@
+name=artd companion zygisk/armeabi-v7a.so
